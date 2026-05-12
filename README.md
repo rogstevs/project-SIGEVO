@@ -145,7 +145,19 @@ Netlify ofrece un plan "Free Forever" (con un sistema de créditos actualizado a
 
 ---
 
-## 11. Próximos Pasos (Hacia un TRL 7-9)
+## 11. Análisis del Proyecto según las 5 Métricas Principales de Calidad de Software
+
+El proyecto SIGEVO ha sido diseñado y evaluado teniendo en cuenta las métricas estándar de calidad de software (basadas en modelos como ISO/IEC 25010):
+
+1. **Funcionalidad / Confiabilidad:** El prototipo asegura el cumplimiento de los requerimientos clave (agendamiento, reportes, seguimiento) mediante flujos precisos. Las validaciones en los formularios y el manejo controlado del estado previenen fallos en la interacción y garantizan resultados consistentes durante la simulación.
+2. **Usabilidad:** Diseño altamente centrado en el usuario con un enfoque *mobile-first*. La interfaz intuitiva, el contraste visual adecuado (estética premium) y la jerarquía clara de la información reducen la curva de aprendizaje, facilitando su adopción por parte de ciudadanos de diferentes edades y operadores técnicos.
+3. **Eficiencia / Rendimiento:** Construida como una SPA (*Single Page Application*) con React y Vite, la plataforma minimiza el consumo de recursos. Los tiempos de carga son extremadamente rápidos, permitiendo transiciones fluidas entre las distintas vistas sin necesidad de recargar la página completa.
+4. **Mantenibilidad:** El código fuente está estructurado de manera modular y declarativa. El uso de componentes funcionales de React y clases utilitarias de Tailwind CSS facilita la lectura, la actualización y la corrección de errores, permitiendo que el proyecto escale sin acumular una deuda técnica inmanejable.
+5. **Portabilidad:** La aplicación web es completamente responsiva y *cross-browser*, lo que significa que opera perfectamente en cualquier dispositivo moderno (smartphones, tablets, PCs). Además, su arquitectura desacoplada y frontend estático permite despliegues sencillos y directos en casi cualquier plataforma de hosting web moderno (ej. Netlify).
+
+---
+
+## 12. Próximos Pasos (Hacia un TRL 7-9)
 
 Para llevar este prototipo a un ambiente de producción real:
 1. **Desarrollo Backend API:** Reemplazar el estado local en React por llamadas a una API RESTful o GraphQL.
