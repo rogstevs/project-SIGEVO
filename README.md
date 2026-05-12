@@ -14,7 +14,7 @@
 
 ---
 
-## 1. 📌 Introducción
+## 1.  Introducción
 
 El presente documento unifica la descripción técnica, la arquitectura, la evolución y los flujos del prototipo web de alta fidelidad para el **Sistema de Gestión de Residuos Voluminosos (SIGEVO)**. 
 
@@ -22,7 +22,7 @@ El objetivo de la plataforma es optimizar y organizar la recolección de residuo
 
 ---
 
-## 2. 📈 Evolución de la Madurez Tecnológica (TRL 1 al TRL 4)
+## 2.  Evolución de la Madurez Tecnológica (TRL 1 al TRL 4)
 
 El proyecto ha sido evaluado bajo la escala de Niveles de Madurez Tecnológica (TRL - Technology Readiness Levels), alcanzando satisfactoriamente un **TRL 4**:
 
@@ -33,7 +33,7 @@ El proyecto ha sido evaluado bajo la escala de Niveles de Madurez Tecnológica (
 
 ---
 
-## 3. 🚀 Arquitectura y Tecnologías
+## 3.  Arquitectura y Tecnologías
 
 La plataforma se estructura en dos grandes entornos alojados en una *Single Page Application (SPA)*:
 1. **Portal Público:** Orientado a ciudadanos y JAC. Enfoque mobile-first, accesible e intuitivo.
@@ -48,7 +48,7 @@ La plataforma se estructura en dos grandes entornos alojados en una *Single Page
 
 ---
 
-## 4. 🧩 Épicas y Módulos Principales
+## 4.  Épicas y Módulos Principales
 
 ### EP-1: Módulo de Agendamiento
 *Dirigido a: Habitantes de San Cristóbal.*
@@ -69,7 +69,7 @@ La plataforma se estructura en dos grandes entornos alojados en una *Single Page
 
 ---
 
-## 5. 👥 Roles de Usuario y Funcionalidades (Flujos)
+## 5.  Roles de Usuario y Funcionalidades (Flujos)
 
 El sistema adapta su interfaz dependiendo del rol (simulado vía el estado `userRole`):
 
@@ -80,7 +80,7 @@ El sistema adapta su interfaz dependiendo del rol (simulado vía el estado `user
 
 ---
 
-## 6. 🎨 Diseño y UX/UI (Estética Premium)
+## 6.  Diseño y UX/UI (Estética Premium)
 
 El diseño asegura que la comunidad y operadores adopten la herramienta con facilidad:
 * **Jerarquía de la Información:** Formularios lógicos con separación visual (ej. validación de contacto de la JAC antes de pedir detalles del residuo).
@@ -90,7 +90,7 @@ El diseño asegura que la comunidad y operadores adopten la herramienta con faci
 
 ---
 
-## 7. 🧠💻 Proceso de Desarrollo Híbrido
+## 7.  Proceso de Desarrollo Híbrido
 
 El proyecto se construyó a partir de una sólida base de planificación por parte del equipo de desarrollo, apoyados en herramientas de Inteligencia Artificial(IA) como asistente de codificación. Es importante aclarar que todos los procesos realizados o sugeridos por la IA fueron estrictamente supervisados, validados y ajustados acorde a las especificaciones y necesidades del proyecto. La IA funcionó exclusivamente como una herramienta de apoyo a la codificación y no reemplazó el conocimiento técnico, el criterio arquitectónico ni la creatividad de los desarrolladores.
 
@@ -105,7 +105,7 @@ El proyecto se construyó a partir de una sólida base de planificación por par
 
 ---
 
-## 8. 📂 Estructura del Código y `Sigevo.jsx`
+## 8.  Estructura del Código y `Sigevo.jsx`
 
 ```text
 project-SIGEVO/
@@ -145,7 +145,7 @@ Netlify ofrece un plan "Free Forever" (con un sistema de créditos actualizado a
 
 ---
 
-## 11. 🔮 Próximos Pasos (Hacia un TRL 7-9)
+## 11. Próximos Pasos (Hacia un TRL 7-9)
 
 Para llevar este prototipo a un ambiente de producción real:
 1. **Desarrollo Backend API:** Reemplazar el estado local en React por llamadas a una API RESTful o GraphQL.
