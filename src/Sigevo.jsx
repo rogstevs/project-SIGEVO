@@ -179,7 +179,7 @@ function LoginModal({ isOpen, onClose, onLogin }) {
                 <div className="p-8 bg-slate-50">
                     <div className="mb-8 text-center">
                         <h3 className="text-2xl font-black text-slate-900 uppercase tracking-tight mb-2">Bienvenido</h3>
-                        <p className="text-slate-500 font-medium text-sm">Ingresa tus credenciales para acceder al portal.</p>
+                        <p className="text-slate-500 font-medium text-sm">Ingresa tus credenciales para acceder al portal.(Para pruebas ingresa cualquier valor)</p>
                     </div>
 
                     <form onSubmit={handleLogin} className="space-y-6">
